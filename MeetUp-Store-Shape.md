@@ -6,7 +6,6 @@ store = {
       [groupId]: {
         groupData,
       },
-      optionalOrderedList: [],
     },
     singleGroup: {
       groupData,
@@ -35,12 +34,12 @@ store = {
       Group: {
         groupData,
       },
-      // Note that venue here will have more information than venue did in the all events slice. (Refer to your API Docs for more info)
+      //Venue here has more information than venue did in the all events slice.
       Venue: {
         venueData,
       },
       EventImages: [imagesData],
-      // These would be extra features, not required for your first 2 CRUD features
+      // BONUS FEATURES
       Members: [membersData],
       Attendees: [attendeeData],
     },
