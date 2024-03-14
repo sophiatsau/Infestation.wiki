@@ -14,6 +14,7 @@ store = {
         organizerData,
       },
       Venues: [venuesData],
+      Members: [membersData],
     },
   },
   events: {
@@ -40,7 +41,6 @@ store = {
       },
       EventImages: [imagesData],
       // BONUS FEATURES
-      Members: [membersData],
       Attendees: [attendeeData],
     },
   },
