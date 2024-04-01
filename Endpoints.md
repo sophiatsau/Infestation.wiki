@@ -65,7 +65,10 @@ Returns the information about the current user that is logged in.
         "firstName": "John",
         "lastName": "Smith",
         "email": "john.smith@gmail.com",
-        "username": "JohnSmith"
+        "username": "JohnSmith",
+        "memberships": [
+            {"groupId": 1, "status": "co-host"}
+        ]
       }
     }
     ```
@@ -121,7 +124,10 @@ information.
         "firstName": "John",
         "lastName": "Smith",
         "email": "john.smith@gmail.com",
-        "username": "JohnSmith"
+        "username": "JohnSmith",
+        "memberships": [
+            {"groupId": 1, "status": "co-host"}
+        ]
       }
     }
     ```
@@ -196,7 +202,8 @@ user's information.
         "firstName": "John",
         "lastName": "Smith",
         "email": "john.smith@gmail.com",
-        "username": "JohnSmith"
+        "username": "JohnSmith",
+        "memberships": []
       }
     }
     ```
