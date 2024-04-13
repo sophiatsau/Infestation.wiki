@@ -29,13 +29,13 @@ store = {
         },
       },
     },
-    // In this slice we have much more info about the event than in the allEvents slice.
+    // This slice has more details than allEvents
     singleEvent: {
       eventData,
       Group: {
         groupData,
       },
-      //Venue here has more information than venue did in the all events slice.
+      //This slice is more detailed than in allEvents
       Venue: {
         venueData,
       },
