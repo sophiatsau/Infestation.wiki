@@ -14,7 +14,7 @@ store = {
         organizerData,
       },
       Venues: [venuesData],
-      Members: [membersData],
+      Members: {membersData}, // Only appears after clicking "View Members" on the '/groups/:groupId' page
     },
   },
   events: {
@@ -41,7 +41,7 @@ store = {
       },
       EventImages: [imagesData],
       // BONUS FEATURES
-      Attendees: [attendeeData],
+      Attendees: {attendeeData},
     },
   },
 };
