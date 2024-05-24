@@ -40,8 +40,7 @@ store = {
         venueData,
       },
       EventImages: [imagesData],
-      // BONUS FEATURES
-      Attendees: {attendeeData},
+      Attendees: {attendeeData}, // Appears after clicking "View Attendees" on the '/events/:eventId' page
     },
   },
 };
